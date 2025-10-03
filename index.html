@@ -1,0 +1,116 @@
+<!--
+Simple single-file static website template for GitHub Pages.
+This repository intentionally does NOT contain any proxy/unblocker code.
+Use it as a personal landing page, resource hub, or documentation site.
+
+Contents:
+- index.html  (single-file site)
+- README.md   (deployment + legal note)
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your GitHub Pages Site</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#7dd3fc}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:#e6eef6;background:linear-gradient(180deg,var(--bg),#071022);margin:0;padding:32px;}
+    .wrap{max-width:900px;margin:0 auto}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#0ea5a9,#7dd3fc);display:flex;align-items:center;justify-content:center;font-weight:700;color:#022;}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:6px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    a.button{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;background:linear-gradient(90deg,var(--accent),#38bdf8);color:#042;font-weight:600}
+    footer{color:var(--muted);margin-top:28px;font-size:13px}
+    .notice{background:#111827;color:#f8fafc;padding:12px;border-radius:10px;margin-top:18px}
+    pre{white-space:pre-wrap;font-size:13px;color:#cfe9fb}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">GH</div>
+      <div>
+        <h1>Your GitHub Pages Site</h1>
+        <p class="lead">A simple static site template. Ready to drop into a repository and enable GitHub Pages.</p>
+      </div>
+    </header>
+
+    <div class="notice">
+      <strong>Important:</strong> This project intentionally does <em>not</em> include any proxy, VPN, or unblocker functionality. I can't help build tools intended to bypass network restrictions, but I can help you create a legal, static website (like this one) and show how to deploy it on GitHub Pages.
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>About</h3>
+        <p class="lead">Use this single-file site as a personal landing page, documentation hub, or resources list. It's fully static (HTML + CSS) and works out-of-the-box on GitHub Pages.</p>
+        <p><a class="button" href="#deploy">Deploy on GitHub Pages</a></p>
+      </div>
+
+      <div class="card">
+        <h3>Resources</h3>
+        <ul>
+          <li>Links to your projects or docs</li>
+          <li>A link to your GitHub repo</li>
+          <li>Contact or social links</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Example Snippet</h3>
+        <p class="lead">Add code samples, guides, or anything else. This site is intentionally minimal.</p>
+      </div>
+
+      <div class="card">
+        <h3>Contact</h3>
+        <p class="lead">Put an email or link to your socials here.</p>
+      </div>
+    </div>
+
+    <section id="deploy" style="margin-top:22px">
+      <div class="card">
+        <h3>Deploy to GitHub Pages</h3>
+        <ol>
+          <li>Create a new repository on GitHub (public or private).</li>
+          <li>Place this file as <code>index.html</code> at the repository root.</li>
+          <li>Commit & push to the <code>main</code> branch (or <code>master</code> if you prefer).</li>
+          <li>Open the repository settings &gt; Pages (or "Pages" in the sidebar): select the branch (main) and root folder, then Save.</li>
+          <li>After a minute or two, your site will be available at <code>https://&lt;your-username&gt;.github.io/&lt;repo-name&gt;/</code>.</li>
+        </ol>
+        <p class="lead">If you want a custom domain, add a <code>CNAME</code> file and configure DNS as documented by GitHub.</p>
+      </div>
+    </section>
+
+    <section style="margin-top:18px">
+      <div class="card">
+        <h3>Legal & Safety Note</h3>
+        <p class="lead">Building or distributing tools designed to circumvent network access controls, content filters, or paywalls can be illegal or violate terms of service. I can't assist with creating unblockers, proxies, or bypass tools. If you need legitimate remote access to your own systems, consider secure, approved solutions such as VPN services, SSH tunnels you control, or vendor-provided remote-access tools, and check local laws and organizational policies first.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>Want this customized? I can update colors, add sections, or create multiple pages—just tell me what you want your site to show.</div>
+    </footer>
+  </div>
+</body>
+</html>
+
+
+<!-- README.md content below (for convenience in the repo) -->
+
+<!--
+README.md
+
+How to use:
+1) Create a new GitHub repository.
+2) Add this index.html file to the repository root and commit.
+3) Push to GitHub.
+4) Enable GitHub Pages in repository Settings -> Pages (choose branch main and root).
+5) Visit the provided URL after a short propagation delay.
+
+Reminder: This repo template purposefully omits any proxy/unblocker code. For legitimate remote access help, consult official tools/providers.
+-->
